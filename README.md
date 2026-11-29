@@ -74,7 +74,7 @@ Because I had tuned the design while looking at the same test set, I re-estimate
 
 The ensemble beat the single net in all 5 folds (gain 0.17–0.32 MPa), so the improvement is consistent, not a lucky split.
 
-### Step 8: Learning-rate schedule
+### Step 8: Learning-rate schedule(Cosine annealing LR)
 Controlled comparison on identical folds and seeds:
 
 | Variant | Ensemble RMSE | Folds won | Mean gain |
