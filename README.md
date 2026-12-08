@@ -1,6 +1,6 @@
 # Concrete Compressive Strength Prediction (PyTorch)
 
-Predicting concrete compressive strength (MPa) from mix composition and age, starting from a simple linear model and ending with a cosine-scheduled ensembled neural network, evaluated with 5-fold cross-validation.
+Predicting concrete compressive strength (MPa) from mix composition (elements proportion) and age, starting from a simple linear model and ending with a cosine-scheduled ensembled neural network, evaluated with 5-fold cross-validation.
 
 **Final result (5-fold CV): RMSE ≈ 4.3 MPa, R² ≈ 0.93**, versus RMSE 10.9 MPa and R² 0.54 for the linear baseline.
 
